@@ -1,16 +1,19 @@
-## Hi there 👋
+# Hi, I'm Eeman 👋
 
-<!--
-**EemanQAA/EemanQAA** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+IT student in Islamabad. I build AI agents, full-stack apps and tools for Urdu speakers.
 
-Here are some ideas to get you started:
+### Projects
+- **[AutoQa-agent](https://github.com/EemanQAA/AutoQa-agent)**: AI agents that test a web app, trace bugs and fix them 
+- **[cyberguard](https://github.com/EemanQAA/cyberguard)**: security toolkit for passwords, phishing links and data leaks 
+- **[FixItHub](https://github.com/EemanQAA/FixItHub)**: maintenance request app that works offline
+- **[samajh](https://github.com/EemanQAA/samajh)**: a git hook that quizzes you on your code before you commit
+- **[token-tax](https://github.com/EemanQAA/token-tax)** ([demo](https://eemanqaa.github.io/token-tax/)): how many more AI tokens Urdu costs
+- **[lafz](https://github.com/EemanQAA/lafz)** ([demo](https://eemanqaa.github.io/lafz/)): Roman Urdu search by sound
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Tools I use
+Python · C# / .NET · JavaScript · PostgreSQL · Docker
+
+### Now
+Working on Adal-Flow, a startup incubated at WISE Lab.
+
+📫 [LinkedIn]www.linkedin.com/in/eeman-qamar-195898335

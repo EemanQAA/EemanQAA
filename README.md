@@ -16,4 +16,4 @@ Python · C# / .NET · JavaScript · PostgreSQL · Docker
 ### Now
 Working on Adal-Flow, a startup incubated at WISE Lab.
 
-📫 [LinkedIn]www.linkedin.com/in/eeman-qamar-195898335
+📫 [LinkedIn](https://www.linkedin.com/in/eeman-qamar-195898335)
